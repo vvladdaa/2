@@ -1,0 +1,96 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    //int num;
+    //cout << "Enter your num(100000-999999): ";
+    //cin >> num;
+    //if (num < 100000);
+    //if (num>999999){
+    //    cout << "Error! Your num isn't a 6-digit number!" << endl;
+    //}
+    //else {
+    //    int a = num / 100000 % 10;
+    //    int b = num / 10000 % 10;
+    //    int c = num / 1000 % 10;
+    //    int d = num / 100 % 10;
+    //    int e = num / 10 % 10;
+    //    int f = num % 10;
+
+    //    int sum1 = a + b + c;
+    //    int sum2 = d + e + f;
+
+    //    if (sum1 == sum2) {
+    //        cout << "It's a lucky num!" << endl;
+    //    }
+    //    else {
+    //        cout << "It's not a lucky num=(." << endl;
+    //    }
+    //}
+ 
+    //int num;
+    //cout << "Enter a 4-digit num: ";
+    //cin >> num;
+
+    //if (num < 1000);
+    //if (num>9999){
+    //    cout << "Error! Your num isn't a 4-digit number!" << endl;
+    //}
+    //else {
+    //    int a = num / 1000;
+    //    int b = (num / 100) % 10;
+    //    int c = (num / 10) % 10;
+    //    int d = num % 10;
+    //    int newnum = b * 1000 + a * 100 + d * 10 + c;
+
+    //    cout << "New number: " << newnum << endl;
+    //}
+
+        //int a, b, c, d, e, f, g;
+        //cout << "Enter 7 nums:\n";
+        //cin >> a >> b >> c >> d >> e >> f >> g;
+
+        //int max = a;
+
+        //if (b > max) max = b;
+        //if (c > max) max = c;
+        //if (d > max) max = d;
+        //if (e > max) max = e;
+        //if (f > max) max = f;
+        //if (g > max) max = g;
+
+        //cout << "Max num: " << max << endl;
+        double distAB, distBC;
+        int weight;
+        int consumption;
+
+        cout << "Enter the distance from A to B (in km): ";
+        cin >> distAB;
+        cout << "Enter the distance from B to C (in km): ";
+        cin >> distBC;
+        cout << "Enter the cargo weight (in kg): ";
+        cin >> weight;
+
+        if (weight > 2000) {
+            cout << "The plane cannot carry more than 2000 kg!" << endl;
+        }
+
+        if (weight <= 500) consumption = 1;
+        else if (weight <= 1000) consumption = 4;
+        else if (weight <= 1500) consumption = 7;
+        else consumption = 9;
+
+        double fuelAB = distAB * consumption;
+        double fuelBC = distBC * consumption;
+
+        if (fuelAB > 300) {
+            cout << "It's impossible to fly from A to B with a full tank." << endl;
+        }
+        else if (fuelBC > 300) {
+            cout << "It's impossible to fly from B to Ca with a full tan.л" << endl;
+        }
+        else {
+            double requiredRefuel = fuelBC;
+            cout << "Minimum amount of fuel needed to refuel at point B: " << requiredRefuel << " liters." << endl;
+        }
+    }
